@@ -182,6 +182,10 @@ You can also install a skill for a **specific Gradio Space**, which generates AP
 gradio skills add abidlabs/en2fr
 ```
 
+### Portfolio study
+
+[**Synthetic evidence highlights**](studies/gradio-evidence-highlights/README.md) validates Unicode spans and shows the tokens returned by Gradio HighlightedText for synthetic input.
+
 ## Questions?
 
 If you'd like to report a bug or have a feature request, please create an [issue on GitHub](https://github.com/gradio-app/gradio/issues/new/choose). For general questions about usage, we are available on [our Discord server](https://discord.com/invite/feTf9x3ZSB) and happy to help.
